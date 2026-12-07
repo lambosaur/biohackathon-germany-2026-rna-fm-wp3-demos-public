@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+._*
+
+# Data: only the READMEs and the WP1 QC table are in git.
+/data/*
+!/data/README.md
+!/data/wp1_qc/
+/precomputed_results/*
+!/precomputed_results/README.md
+/figures/

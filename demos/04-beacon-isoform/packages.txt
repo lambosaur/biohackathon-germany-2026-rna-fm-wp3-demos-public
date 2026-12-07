@@ -1,0 +1,5 @@
+wp3-data.tar.gz
+wp3-pooled-BEACON-Isoform-kmer.tar.gz
+wp3-pooled-BEACON-Isoform-orthrus_4track.tar.gz
+wp3-pooled-BEACON-Isoform-rnafm.tar.gz
+wp3-results-meta.tar.gz

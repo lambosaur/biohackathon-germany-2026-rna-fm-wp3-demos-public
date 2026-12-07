@@ -1,0 +1,6 @@
+wp3-data.tar.gz
+wp3-pooled-mRNABench-mrl-sample-varying-kmer.tar.gz
+wp3-pooled-mRNABench-mrl-sample-varying-orthrus_4track.tar.gz
+wp3-pooled-mRNABench-mrl-sample-varying-rnafm.tar.gz
+wp3-pooled-mRNABench-mrl-sample-varying-utrlm.tar.gz
+wp3-results-meta.tar.gz

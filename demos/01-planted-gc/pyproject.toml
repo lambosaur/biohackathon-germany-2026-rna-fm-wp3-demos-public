@@ -1,0 +1,19 @@
+[project]
+name = "wp3-01-planted-gc"
+version = "0.1.0"
+description = "WP3 teaching notebook: planted_gc"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "wp3demo",
+    "jupyterlab",
+    "ipykernel",
+    "jupytext",
+    "nbconvert",
+    "umap-learn",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+wp3demo = { path = "../../wp3demo", editable = true }

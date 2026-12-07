@@ -1,0 +1,28 @@
+# Data paths of the WP3 teaching demos.
+# This file is the only place that sets where the notebooks read data.
+# A relative path starts at the folder of this file (the root of the repository).
+# An absolute path is also correct.
+# To use another file, set WP3_CONFIG to its path before you start Jupyter.
+
+[data]
+# Input data: sequences, labels, splits and per-sequence features.
+subsets = "data/subsets"            # row lists and the index of all collection/dataset/split sets
+inputs = "data/inputs"              # sequences and labels (<collection>/<dataset>/<major>/<split>.tsv.gz)
+covariates = "data/covariates"      # length, GC, uAUG and other sequence features
+goldstandard = "data/goldstandard"  # base pairs of the structure sets (pdb_ss, archiveii_nr)
+wp1_qc = "data/wp1_qc/combined_classes_results.csv"  # WP1 QC results (Zenodo 10.5281/zenodo.23324188)
+
+[precomputed_results]
+# Results of the WP3 precompute: embeddings, maps and reports.
+precomputed = "precomputed_results/precomputed"                        # pooled embeddings
+precomputed_nucleotide = "precomputed_results/precomputed_nucleotide"  # per-nucleotide embeddings
+precomputed_maps = "precomputed_results/precomputed_maps"              # attention and pair maps
+reports = "precomputed_results/reports"                                # scores, probes, selections
+manifests = [
+  "precomputed_results/MANIFEST.sha256",
+  "precomputed_results/MANIFEST_phase2_nas.sha256",
+]
+
+[outputs]
+# Files that the notebooks write.
+figures = "figures"  # PNG files, one folder per demo, if SAVE_FIGURES = True in the notebook

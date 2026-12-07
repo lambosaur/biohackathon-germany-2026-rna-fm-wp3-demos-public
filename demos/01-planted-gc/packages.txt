@@ -1,0 +1,8 @@
+wp3-data.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc-kmer.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc-rnafm.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc-structrfm.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc_matched-kmer.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc_matched-rnafm.tar.gz
+wp3-pooled-denbi-rna-fm-planted_gc_matched-structrfm.tar.gz
+wp3-results-meta.tar.gz

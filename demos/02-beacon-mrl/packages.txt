@@ -1,0 +1,6 @@
+wp3-data.tar.gz
+wp3-pooled-BEACON-MeanRibosomeLoading-kmer.tar.gz
+wp3-pooled-BEACON-MeanRibosomeLoading-orthrus_4track.tar.gz
+wp3-pooled-BEACON-MeanRibosomeLoading-rnafm.tar.gz
+wp3-pooled-BEACON-MeanRibosomeLoading-utrlm.tar.gz
+wp3-results-meta.tar.gz

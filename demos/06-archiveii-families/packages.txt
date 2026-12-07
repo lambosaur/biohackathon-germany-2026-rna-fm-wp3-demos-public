@@ -1,0 +1,7 @@
+wp3-data.tar.gz
+wp3-maps-wang2026-archiveii_nr-rnafm-trained.tar.gz
+wp3-maps-wang2026-archiveii_nr-rnafm-untrained.tar.gz
+wp3-nucleotide-wang2026-archiveii_nr-rnafm-trained.tar.gz
+wp3-pooled-wang2026-archiveii_nr-kmer.tar.gz
+wp3-pooled-wang2026-archiveii_nr-rnafm.tar.gz
+wp3-results-meta.tar.gz

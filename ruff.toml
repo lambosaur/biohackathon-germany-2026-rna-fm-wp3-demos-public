@@ -1,0 +1,11 @@
+# Python lint and format of the helpers and the Jupytext notebooks.
+line-length = 102
+extend-exclude = ["*.ipynb"]
+
+[lint]
+extend-select = ["I", "UP", "B", "SIM", "ANN"]
+# zip() over subplot axes and their panels: equal lengths by construction.
+ignore = ["B905"]
+
+[lint.isort]
+combine-as-imports = true

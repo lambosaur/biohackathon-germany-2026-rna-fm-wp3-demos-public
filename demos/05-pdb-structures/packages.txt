@@ -1,0 +1,8 @@
+wp3-data.tar.gz
+wp3-maps-wang2026-pdb_ss-ribonanzanet-trained.tar.gz
+wp3-maps-wang2026-pdb_ss-rnafm-trained.tar.gz
+wp3-maps-wang2026-pdb_ss-rnafm-untrained.tar.gz
+wp3-maps-wang2026-pdb_ss-structrfm-trained.tar.gz
+wp3-nucleotide-wang2026-pdb_ss-rnafm-trained.tar.gz
+wp3-nucleotide-wang2026-pdb_ss-rnafm-untrained.tar.gz
+wp3-results-meta.tar.gz

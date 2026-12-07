@@ -1,0 +1,13 @@
+[project]
+name = "wp3demo"
+version = "0.1.0"
+description = "Helpers of the WP3 teaching notebooks (BioHackathon Germany 2026, RNA-FM track)"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy>=2", "pandas>=2.2", "scipy", "scikit-learn", "matplotlib", "seaborn"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wp3demo"]

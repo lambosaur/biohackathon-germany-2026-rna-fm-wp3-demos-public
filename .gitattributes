@@ -1,0 +1,2 @@
+# The WP1 QC table keeps its original bytes (CRLF), so its sha256 in data/README.md stays valid.
+data/wp1_qc/*.csv -text
